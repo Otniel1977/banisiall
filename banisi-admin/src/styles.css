@@ -1,0 +1,126 @@
+/* Material Icons */
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+/* Material Theme - Ruta corregida */
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+/* Reset y estilos globales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: #fafafa;
+}
+
+body {
+  margin: 0;
+}
+
+/* Clases de utilidad */
+.full-width {
+  width: 100%;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-16 {
+  margin-bottom: 16px;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+/* Customización de Material */
+.mat-mdc-card {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+}
+
+.mat-mdc-button.mat-primary {
+  background-color: #e91e63;
+}
+
+.mat-mdc-raised-button.mat-primary {
+  background-color: #e91e63;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mat-mdc-card {
+    margin: 8px;
+  }
+}
+
+/* ===========================================
+   AGREGAR ESTO AL FINAL DE src/styles.css
+   ========================================== */
+
+/* Dialog customization */
+.custom-dialog-container .mat-mdc-dialog-container {
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+}
+
+.custom-dialog-container .mat-mdc-dialog-title {
+  margin: 0;
+  padding: 0;
+}
+
+.custom-dialog-container .mat-mdc-dialog-content {
+  margin: 0;
+  padding: 20px 24px;
+}
+
+.custom-dialog-container .mat-mdc-dialog-actions {
+  margin: 0;
+  padding: 0 24px 20px 24px;
+}
+
+/* Chip customization for dialogs */
+.mat-mdc-chip {
+  border-radius: 16px;
+  font-size: 0.85em;
+}
+
+/* Scrollbar styling for dialog content */
+.dialog-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dialog-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.dialog-content::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.dialog-content::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Animation for dialog */
+.mat-mdc-dialog-container {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}

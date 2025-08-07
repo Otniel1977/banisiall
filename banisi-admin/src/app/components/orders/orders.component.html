@@ -1,0 +1,30 @@
+
+    <div class="orders-container">
+      <div class="header">
+        <h1>Gestión de Órdenes</h1>
+      </div>
+
+      <mat-card>
+        <mat-card-content>
+          <p *ngIf="orders.length === 0">No hay órdenes registradas</p>
+          
+          <div class="orders-grid" *ngIf="orders.length > 0">
+            <mat-card *ngFor="let order of orders" class="order-card">
+              <mat-card-header>
+                <mat-card-title>Orden #{{ order.id || 'N/A' }}</mat-card-title>
+                <mat-card-subtitle>{{ order.date || 'Sin fecha' }}</mat-card-subtitle>
+              </mat-card-header>
+              <mat-card-content>
+                <p><strong>Cliente:</strong> {{ order.customerName || 'N/A' }}</p>
+                <p><strong>Total:</strong> \${{ order.total || 0 }}</p>
+                <p><strong>Estado:</strong> {{ order.status || 'Pendiente' }}</p>
+              </mat-card-content>
+              <mat-card-actions>
+                <button mat-button color="primary">Ver Detalles</button>
+              </mat-card-actions>
+            </mat-card>
+          </div>
+        </mat-card-content>
+      </mat-card>
+    </div>
+  

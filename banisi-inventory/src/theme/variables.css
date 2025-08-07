@@ -1,0 +1,225 @@
+/* src/theme/variables.css */
+
+/* Ionic Variables and Theming. For more info, please see:
+http://ionicframework.com/docs/theming/ */
+
+/** Ionic CSS Variables **/
+:root {
+  /* Colores principales de Banisi */
+  --ion-color-primary: #e91e63;
+  --ion-color-primary-rgb: 233, 30, 99;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #cd1a57;
+  --ion-color-primary-tint: #ec3473;
+
+  /* Colores secundarios basados en el rosa de Banisi */
+  --ion-color-secondary: #f06292;
+  --ion-color-secondary-rgb: 240, 98, 146;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #d35580;
+  --ion-color-secondary-tint: #f2729d;
+
+  /* Success en verde suave */
+  --ion-color-success: #4caf50;
+  --ion-color-success-rgb: 76, 175, 80;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #439a46;
+  --ion-color-success-tint: #5eb862;
+
+  /* Warning en naranja */
+  --ion-color-warning: #ff9800;
+  --ion-color-warning-rgb: 255, 152, 0;
+  --ion-color-warning-contrast: #ffffff;
+  --ion-color-warning-contrast-rgb: 255, 255, 255;
+  --ion-color-warning-shade: #e08600;
+  --ion-color-warning-tint: #ffa21a;
+
+  /* Danger en rojo */
+  --ion-color-danger: #f44336;
+  --ion-color-danger-rgb: 244, 67, 54;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #d73930;
+  --ion-color-danger-tint: #f5574a;
+
+  /* Light colors */
+  --ion-color-light: #f5f5f5;
+  --ion-color-light-rgb: 245, 245, 245;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d8d8d8;
+  --ion-color-light-tint: #f6f6f6;
+
+  /* Medium colors */
+  --ion-color-medium: #989aa2;
+  --ion-color-medium-rgb: 152, 154, 162;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #86888f;
+  --ion-color-medium-tint: #a2a4ab;
+
+  /* Dark colors */
+  --ion-color-dark: #222428;
+  --ion-color-dark-rgb: 34, 36, 40;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #1e2023;
+  --ion-color-dark-tint: #383a3e;
+
+  /* Background and text */
+  --ion-background-color: #ffffff;
+  --ion-background-color-rgb: 255, 255, 255;
+  --ion-text-color: #333333;
+  --ion-text-color-rgb: 51, 51, 51;
+}
+
+/* Clases personalizadas para Banisi */
+.banisi-gradient-bg {
+  background: linear-gradient(135deg, #e91e63 0%, #ad1457 50%, #c2185b 100%);
+}
+
+.banisi-card {
+  border-radius: 20px !important;
+  box-shadow: 0 8px 25px rgba(233, 30, 99, 0.15) !important;
+  border: none !important;
+}
+
+.banisi-button {
+  --border-radius: 25px;
+  --box-shadow: 0 4px 15px rgba(233, 30, 99, 0.3);
+  font-weight: 600;
+  text-transform: none;
+  height: 50px;
+}
+
+.banisi-input {
+  --border-radius: 15px;
+  --background: rgba(255, 255, 255, 0.9);
+  --color: #333;
+  --placeholder-color: #666;
+  --padding-start: 20px;
+  --padding-end: 20px;
+  margin: 10px 0;
+}
+
+.banisi-logo {
+  width: 120px;
+  height: 120px;
+  background: #e91e63;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 auto 20px;
+  box-shadow: 0 8px 25px rgba(233, 30, 99, 0.3);
+}
+
+.banisi-title {
+  color: #e91e63;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.banisi-subtitle {
+  color: #e91e63;
+  font-size: 18px;
+  font-weight: 400;
+  text-align: center;
+  font-style: italic;
+}
+
+/* Efectos hover y transiciones */
+.banisi-card:hover {
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+.banisi-button:hover {
+  --box-shadow: 0 6px 20px rgba(233, 30, 99, 0.4);
+  transform: translateY(-1px);
+  transition: all 0.3s ease;
+}
+
+/* Animaciones suaves */
+.ion-page {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Mejoras para inputs */
+.banisi-input ion-input {
+  --color: #333 !important;
+  font-size: 16px;
+}
+
+.banisi-input.item-has-focus {
+  --border-color: #e91e63;
+  --highlight-color: #e91e63;
+}
+
+/* Estilos para tablets */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .banisi-logo {
+    width: 140px;
+    height: 140px;
+    font-size: 26px;
+  }
+  
+  .banisi-title {
+    font-size: 32px;
+  }
+  
+  .banisi-card {
+    margin: 10px;
+  }
+}
+
+/* Estilos para desktop */
+@media (min-width: 1024px) {
+  .banisi-card {
+    max-width: 500px;
+    margin: 20px auto;
+  }
+  
+  .banisi-button {
+    max-width: 300px;
+    margin: 20px auto;
+  }
+}
+
+/* Gradiente animado para splash */
+.banisi-gradient-bg {
+  background: linear-gradient(-45deg, #e91e63, #ad1457, #c2185b, #e91e63);
+  background-size: 400% 400%;
+  animation: gradientShift 4s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Efectos de focus para accesibilidad */
+.banisi-input:focus-within,
+.banisi-button:focus {
+  outline: 2px solid #e91e63;
+  outline-offset: 2px;
+}
+
+/* Mejorar contraste para texto sobre fondo rosa */
+.banisi-gradient-bg .ion-text {
+  text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}

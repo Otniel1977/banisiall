@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|c:\\mac\\home\\desktop\\proyectos\\net\\banisiinventory\\banisiinventory\\banisiinventory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|solutionrelative:banisiinventory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|c:\\mac\\home\\desktop\\proyectos\\net\\banisiinventory\\banisiinventory\\banisiinventory\\controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|solutionrelative:banisiinventory\\controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|c:\\mac\\home\\desktop\\proyectos\\net\\banisiinventory\\banisiinventory\\banisiinventory\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|solutionrelative:banisiinventory\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|c:\\mac\\home\\desktop\\proyectos\\net\\banisiinventory\\banisiinventory\\banisiinventory\\controllers\\orderscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|solutionrelative:banisiinventory\\controllers\\orderscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|c:\\mac\\home\\desktop\\proyectos\\net\\banisiinventory\\banisiinventory\\banisiinventory\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|solutionrelative:banisiinventory\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|c:\\mac\\home\\desktop\\proyectos\\net\\banisiinventory\\banisiinventory\\banisiinventory\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|solutionrelative:banisiinventory\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|c:\\mac\\home\\desktop\\proyectos\\net\\banisiinventory\\banisiinventory\\banisiinventory\\controllers\\userscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|solutionrelative:banisiinventory\\controllers\\userscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|c:\\mac\\home\\desktop\\proyectos\\net\\banisiinventory\\banisiinventory\\banisiinventory\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2175A8F4-B01D-400F-89E4-B870B433BE52}|BanisiInventory\\BanisiInventory.csproj|solutionrelative:banisiinventory\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BanisiInventory\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BanisiInventory\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T05:56:07.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\appsettings.json",
+              "RelativeDocumentMoniker": "BanisiInventory\\appsettings.json",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\appsettings.json",
+              "RelativeToolTip": "BanisiInventory\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T05:29:04.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Program.cs",
+              "RelativeDocumentMoniker": "BanisiInventory\\Program.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Program.cs",
+              "RelativeToolTip": "BanisiInventory\\Program.cs",
+              "ViewState": "AgIAACEAAAAAY2ZmZmYqwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T20:10:45.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatsController.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\StatsController.cs",
+              "RelativeDocumentMoniker": "BanisiInventory\\Controllers\\StatsController.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\StatsController.cs",
+              "RelativeToolTip": "BanisiInventory\\Controllers\\StatsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T20:54:50.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdersControllers.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\OrdersControllers.cs",
+              "RelativeDocumentMoniker": "BanisiInventory\\Controllers\\OrdersControllers.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\OrdersControllers.cs",
+              "RelativeToolTip": "BanisiInventory\\Controllers\\OrdersControllers.cs",
+              "ViewState": "AgIAALcBAABAhczMzMwgwMQBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T20:53:13.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersControllers.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\UsersControllers.cs",
+              "RelativeDocumentMoniker": "BanisiInventory\\Controllers\\UsersControllers.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\UsersControllers.cs",
+              "RelativeToolTip": "BanisiInventory\\Controllers\\UsersControllers.cs",
+              "ViewState": "AgIAAFkBAAAAAAAAAAAAAFkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T21:00:48.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WishListController.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\WishListController.cs",
+              "RelativeDocumentMoniker": "BanisiInventory\\Controllers\\WishListController.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\WishListController.cs",
+              "RelativeToolTip": "BanisiInventory\\Controllers\\WishListController.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAowP0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T20:46:52.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "BanisiInventory\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\proyectos\\net\\BanisiInventory\\BanisiInventory\\BanisiInventory\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "BanisiInventory\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL0BAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T20:26:15.114Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
